@@ -14,9 +14,9 @@ class Program1 {
         
 
         Mobile mb1 = new Mobile("samsung", 7654.23, 5000);
-        Mobile mb2 = new Mobile("samsung", 7654.23, 5000);
-        Mobile mb3 = new Mobile("samsung", 7654.23, 5000);
-        Mobile mb4 = new Mobile("samsung", 7654.23, 5000);
+        Mobile mb2 = new Mobile("oppo", 7654.23, 5000);
+        Mobile mb3 = new Mobile("vivo", 7654.23, 5000);
+        Mobile mb4 = new Mobile("iphone", 7654.23, 5000);
 
         Mobile[] mobiles = {mb1, mb2, mb3, mb4};
         for(Mobile mobile : mobiles){
